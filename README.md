@@ -28,3 +28,6 @@
    - iTextSharp
 2. Собрать (Ctrl+Shift+B)
 3. Запустить (F5)
+
+
+![image alt](https://github.com/Titruv/libr1/blob/master/CkoSYR-hDjhFUuUT0XnkiCRhkIVARf_8erksnT9O1JhSNDB870PeOSZf7u6oLX1vRHIm2Hk6Dvk5wYQKSbYcqSqH.jpg?raw=true)
